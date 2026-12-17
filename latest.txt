@@ -1,1 +1,1 @@
-2625|2.6.15-priv11|https://aka.doubaocdn.com/s/1ilnhCXxD6|9588086416e6b7c8ebf497032b97d785|已加入在线更新功能，后续应用内直接检测下载；保留记住上次频道、千寻源和菜单修复
+2626|2.6.15-priv12|https://aka.doubaocdn.com/s/EeXqxF16ql|fcec30eab328c650fc52b81e6f0e39b1|已加入全自动问题上报：播放失败、网络异常、线路解析失败等自动回传后台；保留在线更新、记住上次频道、千寻源及菜单修复
